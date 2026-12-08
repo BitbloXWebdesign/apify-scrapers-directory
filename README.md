@@ -55,3 +55,9 @@ All Actors are built in pure Node.js (zero headless browser overhead where possi
 ---
 
 Built by [BitbloX](https://bitblox.nl/tools/).
+
+---
+
+## Ready-to-Import n8n Workflow Templates
+
+Download pre-built n8n `.json` workflows for all 20 Actors in [`/n8n-templates/`](./n8n-templates/README.md).

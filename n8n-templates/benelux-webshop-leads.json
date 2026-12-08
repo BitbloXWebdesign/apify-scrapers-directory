@@ -1,0 +1,77 @@
+{
+  "name": "BitbloX - Benelux Webshop Leads (KvK, BTW, Tech Stack)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/bitblox~benelux-webshop-leads/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"sources\": \"both\",\n  \"enrichWebsiteAndTechStack\": true,\n  \"maxItems\": 50\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "apify-run",
+      "name": "Run Benelux Webshop Leads (KvK, BTW, Tech Stack)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Setup Instructions\n1. Set your `APIFY_TOKEN` environment variable in n8n (or replace `{{$env.APIFY_TOKEN}}` in the HTTP Request URL).\n2. Actor page: https://apify.com/bitblox/benelux-webshop-leads\n3. Connect the output to Google Sheets, Slack, Telegram, or your CRM.",
+        "height": 180,
+        "width": 340
+      },
+      "id": "sticky-note",
+      "name": "Setup Instructions",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        80
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Benelux Webshop Leads (KvK, BTW, Tech Stack)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
