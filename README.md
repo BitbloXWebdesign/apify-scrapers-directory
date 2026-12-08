@@ -50,7 +50,7 @@ All Actors are built in pure Node.js (zero headless browser overhead where possi
 | :--- | :--- | :--- | :--- |
 | **Crypto Funding Rate Arbitrage Scanner** | Perpetual funding rates & delta-neutral APY % across Hyperliquid, Bybit, dYdX & Gate.io | $2.00 / 1K pairs | [Open on Apify](https://apify.com/bitblox/crypto-funding-arbitrage) |
 | **Polymarket & Kalshi Arbitrage Scanner** | Matched prediction market odds, YES/NO spreads & hedged arbitrage edges | $2.50 / 1K markets | [Open on Apify](https://apify.com/bitblox/polymarket-kalshi-arbitrage) |
-| **ESPN Multi-Sport API** | Live scores, betting spreads, O/U & standings for NFL, NBA, EPL, UCL, Eredivisie, F1 & UFC | $1.50 / 1K events | [Open on Apify](https://apify.com/bitblox/espn-sports-api) |
+| **ESPN Sports API (Scores, Odds, Injuries & Standings)** | Live scores, betting spreads, player injury reports (NBA/NFL/NHL/MLB) & standings for 11 leagues | $1.50 / 1K items | [Open on Apify](https://apify.com/bitblox/espn-sports-api) |
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "name": "BitbloX - ESPN Multi-Sport Scores, Odds & Standings",
+  "name": "BitbloX - ESPN Sports API: Scores, Odds, Injuries & Standings",
   "nodes": [
     {
       "parameters": {
@@ -27,13 +27,13 @@
         "url": "https://api.apify.com/v2/acts/bitblox~espn-sports-api/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"leagues\": [\n    \"nba\",\n    \"nfl\",\n    \"epl\",\n    \"ucl\"\n  ],\n  \"dataType\": \"scoreboard\",\n  \"maxItems\": 50\n}",
+        "jsonBody": "{\n  \"leagues\": [\n    \"nba\",\n    \"nfl\",\n    \"epl\",\n    \"ucl\"\n  ],\n  \"dataType\": \"all\",\n  \"maxItems\": 50\n}",
         "options": {
           "timeout": 120000
         }
       },
       "id": "apify-run",
-      "name": "Run ESPN Multi-Sport Scores, Odds & Standings",
+      "name": "Run ESPN Sports API (Scores, Odds, Injuries & Standings)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
@@ -43,9 +43,9 @@
     },
     {
       "parameters": {
-        "content": "## Setup Instructions\n1. Set your `APIFY_TOKEN` environment variable in n8n (or replace `{{$env.APIFY_TOKEN}}` in the HTTP Request URL).\n2. Actor page: https://apify.com/bitblox/espn-sports-api\n3. Connect the output to Google Sheets, Slack, Telegram, or your CRM.",
-        "height": 180,
-        "width": 340
+        "content": "## Setup Instructions\n1. Set your `APIFY_TOKEN` environment variable in n8n (or replace `{{$env.APIFY_TOKEN}}` in the HTTP Request URL).\n2. `dataType` can be `scoreboard`, `standings`, `injuries`, `both`, or `all`.\n3. Actor page: https://apify.com/bitblox/espn-sports-api\n4. Connect the output to Google Sheets, Slack, Telegram, or your CRM.",
+        "height": 200,
+        "width": 360
       },
       "id": "sticky-note",
       "name": "Setup Instructions",
@@ -53,7 +53,7 @@
       "typeVersion": 1,
       "position": [
         220,
-        80
+        70
       ]
     }
   ],
@@ -62,7 +62,7 @@
       "main": [
         [
           {
-            "node": "Run ESPN Multi-Sport Scores, Odds & Standings",
+            "node": "Run ESPN Sports API (Scores, Odds, Injuries & Standings)",
             "type": "main",
             "index": 0
           }

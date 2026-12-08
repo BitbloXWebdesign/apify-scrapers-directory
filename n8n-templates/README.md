@@ -23,4 +23,4 @@ Import any `.json` file directly into n8n (**Workflows -> Import from File / URL
 | **Immoweb Belgium Real Estate & Agencies** | `0 8 * * *` | [immoweb-belgium-real-estate-agency-scraper.json](./immoweb-belgium-real-estate-agency-scraper.json) | [Open Actor](https://apify.com/bitblox/immoweb-belgium-real-estate-agency-scraper) |
 | **Crypto Funding Rate Arbitrage Scanner** | `0 * * * *` | [crypto-funding-arbitrage.json](./crypto-funding-arbitrage.json) | [Open Actor](https://apify.com/bitblox/crypto-funding-arbitrage) |
 | **Polymarket & Kalshi Arbitrage Scanner** | `*/30 * * * *` | [polymarket-kalshi-arbitrage.json](./polymarket-kalshi-arbitrage.json) | [Open Actor](https://apify.com/bitblox/polymarket-kalshi-arbitrage) |
-| **ESPN Multi-Sport Scores, Odds & Standings** | `0 * * * *` | [espn-sports-api.json](./espn-sports-api.json) | [Open Actor](https://apify.com/bitblox/espn-sports-api) |
+| **ESPN Sports API: Scores, Odds, Injuries & Standings** | `0 * * * *` | [espn-sports-api.json](./espn-sports-api.json) | [Open Actor](https://apify.com/bitblox/espn-sports-api) |
