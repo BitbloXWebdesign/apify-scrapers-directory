@@ -61,3 +61,12 @@ Built by [BitbloX](https://bitblox.nl/tools/).
 ## Ready-to-Import n8n Workflow Templates
 
 Download pre-built n8n `.json` workflows for all 20 Actors in [`/n8n-templates/`](./n8n-templates/README.md).
+
+
+## Make.com Blueprints (`make-blueprints/`)
+
+Every Actor also has a ready-to-import **Make.com Scenario Blueprint** in [`make-blueprints/`](./make-blueprints):
+
+1. Open **Make.com** -> Create a new Scenario.
+2. Click the bottom-bar **... -> Import Blueprint** and select any `.json` file from `make-blueprints/`.
+3. Replace `YOUR_APIFY_TOKEN` in the HTTP module URL with your Apify API token and connect Google Sheets, Slack, Telegram, or OpenAI.
