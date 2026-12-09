@@ -1,0 +1,44 @@
+{
+  "name": "BitbloX — Bulk Domain RDAP, DNS, SPF/DMARC & SSL Auditor (MCP)",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/bitblox~domain-dns-email-auditor/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"domains\":[\"bitblox.nl\",\"apify.com\"],\"checkRdap\":true,\"checkSsl\":true,\"maxItems\":25}"
+      },
+      "name": "Run Bulk Domain RDAP, DNS, SPF/DMARC & SSL Auditor (MCP)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        480,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Bulk Domain RDAP, DNS, SPF/DMARC & SSL Auditor (MCP)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
