@@ -1,0 +1,44 @@
+{
+  "name": "BitbloX — Universal E-Commerce Product, Price & Stock API (MCP)",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/bitblox~universal-ecommerce-scraper/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"urls\":[\"https://www.geekbuying.com/item/Touroll-B1-Electric-City-Bike-90km-Max-Range-524541.html\"],\"maxItems\":25}"
+      },
+      "name": "Run Universal E-Commerce Product, Price & Stock API (MCP)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        480,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Universal E-Commerce Product, Price & Stock API (MCP)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
