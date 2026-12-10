@@ -1,0 +1,18 @@
+{
+  "name": "BitbloX - npm-pypi-docs-releases-mcp",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/bitblox~npm-pypi-docs-releases-mcp/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "method": "post",
+        "contentType": "application/json",
+        "data": "{\"ecosystem\":\"npm\",\"packages\":[\"astro\",\"zod\"],\"includeReadme\":true}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
