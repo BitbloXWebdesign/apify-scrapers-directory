@@ -1,0 +1,18 @@
+{
+  "name": "BitbloX - clinical-trials-research-mcp",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/bitblox~clinical-trials-research-mcp/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "method": "post",
+        "contentType": "application/json",
+        "data": "{\"condition\":\"diabetes\",\"status\":\"RECRUITING\",\"maxResults\":5}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
