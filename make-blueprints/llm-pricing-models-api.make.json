@@ -1,0 +1,18 @@
+{
+  "name": "BitbloX - llm-pricing-models-api",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/bitblox~llm-pricing-models-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "method": "post",
+        "contentType": "application/json",
+        "data": "{\"minContextLength\":128000,\"sortBy\":\"cheapest_blended\",\"maxResults\":10}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
