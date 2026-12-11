@@ -1,0 +1,18 @@
+{
+  "name": "BitbloX - openalex-academic-research-mcp",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/bitblox~openalex-academic-research-mcp/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "method": "post",
+        "contentType": "application/json",
+        "data": "{\"query\":\"retrieval augmented generation\",\"fromYear\":2023,\"onlyOpenAccess\":true,\"sortBy\":\"cited_by_count\",\"maxResults\":5}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
