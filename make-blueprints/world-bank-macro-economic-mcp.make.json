@@ -1,0 +1,18 @@
+{
+  "name": "BitbloX - world-bank-macro-economic-mcp",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/bitblox~world-bank-macro-economic-mcp/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "method": "post",
+        "contentType": "application/json",
+        "data": "{\"countries\":[\"US\",\"NL\"],\"indicators\":[\"gdp\",\"inflation\"],\"startYear\":2020,\"endYear\":2025}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
