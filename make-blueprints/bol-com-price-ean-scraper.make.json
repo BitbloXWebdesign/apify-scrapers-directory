@@ -1,0 +1,18 @@
+{
+  "name": "BitbloX - bol-com-price-ean-scraper",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/bitblox~bol-com-price-ean-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "method": "post",
+        "contentType": "application/json",
+        "data": "{\"country\":\"nl\",\"searchQueries\":[\"airpods\"],\"eanCodes\":[\"8721516808134\"],\"maxItemsPerQuery\":3,\"proxyConfiguration\":{\"useApifyProxy\":true,\"apifyProxyGroups\":[\"RESIDENTIAL\"],\"apifyProxyCountry\":\"NL\"}}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
