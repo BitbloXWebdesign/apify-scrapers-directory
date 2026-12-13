@@ -1,0 +1,18 @@
+{
+  "name": "BitbloX - steam-games-reviews-mcp",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/bitblox~steam-games-reviews-mcp/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
+        "method": "post",
+        "contentType": "application/json",
+        "data": "{\"searchQuery\":\"Cyberpunk 2077\",\"country\":\"US\",\"maxGames\":2,\"includeReviews\":true,\"maxReviewsPerGame\":3}",
+        "parseResponse": true
+      }
+    }
+  ]
+}
