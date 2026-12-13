@@ -10,7 +10,7 @@
         "url": "https://api.apify.com/v2/acts/bitblox~catawiki-auctions-scraper-mcp/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN",
         "method": "post",
         "contentType": "application/json",
-        "data": "{\"searchQueries\":[\"rolex\"],\"sortBy\":\"closing_soon\",\"onlyNoReserve\":false,\"maxLotsPerQuery\":5}",
+        "data": "{\"searchQueries\":[\"rolex\"],\"sortBy\":\"closing_soon\",\"onlyNoReserve\":false,\"maxLotsPerQuery\":5,\"proxyConfiguration\":{\"useApifyProxy\":true,\"apifyProxyGroups\":[\"RESIDENTIAL\"],\"apifyProxyCountry\":\"NL\"}}",
         "parseResponse": true
       }
     }
