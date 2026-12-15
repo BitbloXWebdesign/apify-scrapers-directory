@@ -1,72 +1,71 @@
-# BitbloX Web Data, AI & Automation Scrapers (Apify Store)
+# BitbloX Apify Scrapers, MCP Tools & n8n/Make.com Blueprints Directory
 
-Lightweight, proxy-friendly Apify Actors for **European E-Commerce, B2B Lead Generation, AI/GEO Readiness, Crypto Funding Arbitrage, Prediction Markets, and Sports APIs**.
+A curated open-source directory of **45 production-ready Apify Actors**, **n8n workflow templates**, **Make.com scenario blueprints**, **4 live RapidAPI REST APIs**, and our hosted **Streamable HTTP Remote MCP Server** (`https://mcp.bitblox.nl/mcp`).
 
-All Actors are built in pure Node.js (zero headless browser overhead where possible), export cleanly to JSON/CSV/Excel, and are ready for **n8n, Make, Zapier, and Apify MCP**.
+## Quick Links
 
----
+- **Apify Store Profile (45 Actors):** [apify.com/bitblox](https://apify.com/bitblox)
+- **Hosted Remote MCP Server (Zero-Install):** `https://mcp.bitblox.nl/mcp` ([GitHub](https://github.com/BitbloXWebdesign/bitblox-mcp-server) · [Glama Connector](https://glama.ai/mcp/connectors/nl.bitblox.mcp/bitblo-x-remote-mcp-server))
+- **RapidAPI REST APIs:** [Global Sports API](https://rapidapi.com/BitbloX/api/global-sports-api-scores-odds-injuries-standings) · [Domain DNS & Email Security API](https://rapidapi.com/BitbloX/api/domain-dns-ssl-email-security-api) · [Global Remote Tech Jobs API](https://rapidapi.com/BitbloX/api/global-remote-tech-jobs-api) · [Global News & RSS API](https://rapidapi.com/BitbloX/api/global-news-rss-feed-api)
+- **European EAN Price Monitoring SaaS:** [EANMonitor.com](https://www.eanmonitor.com/)
+- **Full Tools Overview:** [bitblox.nl/tools](https://bitblox.nl/tools/)
 
-## AI, GEO & Developer Ecosystem
+## All 45 Public Apify Actors (MCP-Ready + n8n & Make Blueprints)
 
-| Actor | What It Extracts | Pricing | Link |
+| # | Apify Actor | No-Code Blueprints | Direct MCP Endpoint |
 | :--- | :--- | :--- | :--- |
-| **llms.txt & AI-Ready Markdown Generator** | Crawls any site via `sitemap.xml` and outputs `llms.txt`, `llms-full.txt`, and RAG-ready Markdown | $2.00 / 1K pages | [Open on Apify](https://apify.com/bitblox/llms-txt-generator) |
-| **AI & GEO Readiness Auditor** | Scores website discoverability for ChatGPT, Perplexity & Claude (`robots.txt`, `llms.txt`, Schema.org) | $4.00 / 1K domains | [Open on Apify](https://apify.com/bitblox/geo-readiness-auditor) |
-| **Chrome Web Store Extensions & Developer Leads** | Extension users, ratings, developer emails, websites, `manifest_version` & permissions | $2.00 / 1K items | [Open on Apify](https://apify.com/bitblox/chrome-web-store-scraper) |
-| **Shopify App Store Tracker** | App metadata, ratings, review counts, pricing plans, categories & Built for Shopify status | $2.50 / 1K apps | [Open on Apify](https://apify.com/bitblox/shopify-app-tracker) |
+| 1 | [Tweakers Pricewatch Scraper (NL/BE Prices, EAN & Shops)](https://apify.com/bitblox/tweakers-pricewatch-scraper) | [n8n](n8n-templates/tweakers-pricewatch-scraper.json) · [Make](make-blueprints/tweakers-pricewatch-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/tweakers-pricewatch-scraper` |
+| 2 | [German B2B Lead & Impressum Enricher (11880.com)](https://apify.com/bitblox/dach-b2b-leads) | [n8n](n8n-templates/dach-b2b-leads.json) · [Make](make-blueprints/dach-b2b-leads.make.json) | `https://mcp.apify.com/?actors=bitblox/dach-b2b-leads` |
+| 3 | [Geizhals EU Price, EAN & Shop Offers Scraper (DE/AT/EU)](https://apify.com/bitblox/geizhals-eu-scraper) | [n8n](n8n-templates/geizhals-eu-scraper.json) · [Make](make-blueprints/geizhals-eu-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/geizhals-eu-scraper` |
+| 4 | [ChatGPT & AI Search SEO Auditor (llms.txt, GEO & Schema)](https://apify.com/bitblox/geo-readiness-auditor) | [n8n](n8n-templates/geo-readiness-auditor.json) · [Make](make-blueprints/geo-readiness-auditor.make.json) | `https://mcp.apify.com/?actors=bitblox/geo-readiness-auditor` |
+| 5 | [EU Public Tenders Scraper (TED.europa.eu)](https://apify.com/bitblox/ted-eu-tenders) | [n8n](n8n-templates/ted-eu-tenders.json) · [Make](make-blueprints/ted-eu-tenders.make.json) | `https://mcp.apify.com/?actors=bitblox/ted-eu-tenders` |
+| 6 | [Shopify App Store Tracker (Reviews, Pricing & Rankings)](https://apify.com/bitblox/shopify-app-tracker) | [n8n](n8n-templates/shopify-app-tracker.json) · [Make](make-blueprints/shopify-app-tracker.make.json) | `https://mcp.apify.com/?actors=bitblox/shopify-app-tracker` |
+| 7 | [Netherlands Used Cars (NL Occasions) + RDW Open Data Enrichment](https://apify.com/bitblox/nl-occasions-rdw) | [n8n](n8n-templates/nl-occasions-rdw.json) · [Make](make-blueprints/nl-occasions-rdw.make.json) | `https://mcp.apify.com/?actors=bitblox/nl-occasions-rdw` |
+| 8 | [Vinted EU Scraper (Prices, Listings & Seller Data)](https://apify.com/bitblox/vinted-eu-scraper) | [n8n](n8n-templates/vinted-eu-scraper.json) · [Make](make-blueprints/vinted-eu-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/vinted-eu-scraper` |
+| 9 | [Cardmarket & TCGplayer Price Enricher (MTG & Pokémon)](https://apify.com/bitblox/tcg-price-enricher) | [n8n](n8n-templates/tcg-price-enricher.json) · [Make](make-blueprints/tcg-price-enricher.make.json) | `https://mcp.apify.com/?actors=bitblox/tcg-price-enricher` |
+| 10 | [Immoweb Belgium Real Estate & Agency Contacts Scraper](https://apify.com/bitblox/immoweb-belgium-real-estate-agency-scraper) | [n8n](n8n-templates/immoweb-belgium-real-estate-agency-scraper.json) · [Make](make-blueprints/immoweb-belgium-real-estate-agency-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/immoweb-belgium-real-estate-agency-scraper` |
+| 11 | [Warhammer 40k & Age of Sigmar Stock & Price Tracker](https://apify.com/bitblox/warhammer-stock-price-tracker) | [n8n](n8n-templates/warhammer-stock-price-tracker.json) · [Make](make-blueprints/warhammer-stock-price-tracker.make.json) | `https://mcp.apify.com/?actors=bitblox/warhammer-stock-price-tracker` |
+| 12 | [eMAG Scraper — Products, EAN Prices & Seller Leads (CUI/Email)](https://apify.com/bitblox/emag-scraper) | [n8n](n8n-templates/emag-scraper.json) · [Make](make-blueprints/emag-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/emag-scraper` |
+| 13 | [Benelux Webshop Leads — KvK, BTW, Email & Tech Stack (NL/BE)](https://apify.com/bitblox/benelux-webshop-leads) | [n8n](n8n-templates/benelux-webshop-leads.json) · [Make](make-blueprints/benelux-webshop-leads.make.json) | `https://mcp.apify.com/?actors=bitblox/benelux-webshop-leads` |
+| 14 | [EU Refurbished Price & Grade Tracker (Refurbed & Swappie)](https://apify.com/bitblox/eu-refurbished-tracker) | [n8n](n8n-templates/eu-refurbished-tracker.json) · [Make](make-blueprints/eu-refurbished-tracker.make.json) | `https://mcp.apify.com/?actors=bitblox/eu-refurbished-tracker` |
+| 15 | [Crypto Funding Rate & Cash-and-Carry Arbitrage Scanner](https://apify.com/bitblox/crypto-funding-arbitrage) | [n8n](n8n-templates/crypto-funding-arbitrage.json) · [Make](make-blueprints/crypto-funding-arbitrage.make.json) | `https://mcp.apify.com/?actors=bitblox/crypto-funding-arbitrage` |
+| 16 | [Polymarket & Kalshi Prediction Market Arbitrage Scanner](https://apify.com/bitblox/polymarket-kalshi-arbitrage) | [n8n](n8n-templates/polymarket-kalshi-arbitrage.json) · [Make](make-blueprints/polymarket-kalshi-arbitrage.make.json) | `https://mcp.apify.com/?actors=bitblox/polymarket-kalshi-arbitrage` |
+| 17 | [llms.txt & AI-Ready Markdown Generator (llms-full.txt + RAG)](https://apify.com/bitblox/llms-txt-generator) | [n8n](n8n-templates/llms-txt-generator.json) · [Make](make-blueprints/llms-txt-generator.make.json) | `https://mcp.apify.com/?actors=bitblox/llms-txt-generator` |
+| 18 | [European ATS Jobs API — Recruitee, Personio & Teamtailor](https://apify.com/bitblox/eu-ats-jobs-scraper) | [n8n](n8n-templates/eu-ats-jobs-scraper.json) · [Make](make-blueprints/eu-ats-jobs-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/eu-ats-jobs-scraper` |
+| 19 | [Chrome Web Store Extensions & Developer Leads Scraper](https://apify.com/bitblox/chrome-web-store-scraper) | [n8n](n8n-templates/chrome-web-store-scraper.json) · [Make](make-blueprints/chrome-web-store-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/chrome-web-store-scraper` |
+| 20 | [ESPN Sports API: Scores, Odds, Injuries & Standings (NBA/NFL)](https://apify.com/bitblox/espn-sports-api) | [n8n](n8n-templates/espn-sports-api.json) · [Make](make-blueprints/espn-sports-api.make.json) | `https://mcp.apify.com/?actors=bitblox/espn-sports-api` |
+| 21 | [Geekbuying Tech Deals Scraper — Mini PC, 3D Printer & EU Stock](https://apify.com/bitblox/geekbuying-scraper) | [n8n](n8n-templates/geekbuying-scraper.json) · [Make](make-blueprints/geekbuying-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/geekbuying-scraper` |
+| 22 | [PDF to LLM Markdown & RAG Chunker (MCP-Ready)](https://apify.com/bitblox/pdf-to-rag-markdown) | [n8n](n8n-templates/pdf-to-rag-markdown.json) · [Make](make-blueprints/pdf-to-rag-markdown.make.json) | `https://mcp.apify.com/?actors=bitblox/pdf-to-rag-markdown` |
+| 23 | [Google News & RSS Monitor for AI Agents (MCP-Ready)](https://apify.com/bitblox/google-news-rss-mcp) | [n8n](n8n-templates/google-news-rss-mcp.json) · [Make](make-blueprints/google-news-rss-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/google-news-rss-mcp` |
+| 24 | [Bulk Domain WHOIS, DNS, Email Security & SSL Auditor (MCP)](https://apify.com/bitblox/domain-dns-email-auditor) | [n8n](n8n-templates/domain-dns-email-auditor.json) · [Make](make-blueprints/domain-dns-email-auditor.make.json) | `https://mcp.apify.com/?actors=bitblox/domain-dns-email-auditor` |
+| 25 | [Apple App Store Apps & Reviews API (MCP-Ready)](https://apify.com/bitblox/apple-app-store-reviews-mcp) | [n8n](n8n-templates/apple-app-store-reviews-mcp.json) · [Make](make-blueprints/apple-app-store-reviews-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/apple-app-store-reviews-mcp` |
+| 26 | [Website to Markdown & RAG Chunks Crawler (MCP-Ready)](https://apify.com/bitblox/website-to-markdown-rag-crawler) | [n8n](n8n-templates/website-to-markdown-rag-crawler.json) · [Make](make-blueprints/website-to-markdown-rag-crawler.make.json) | `https://mcp.apify.com/?actors=bitblox/website-to-markdown-rag-crawler` |
+| 27 | [Website Contacts, Emails, Phones & Tech Stack (MCP)](https://apify.com/bitblox/contact-email-techstack-scraper) | [n8n](n8n-templates/contact-email-techstack-scraper.json) · [Make](make-blueprints/contact-email-techstack-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/contact-email-techstack-scraper` |
+| 28 | [Global Remote & Tech Jobs API — RemoteOK & Remotive (MCP)](https://apify.com/bitblox/remote-tech-jobs-api) | [n8n](n8n-templates/remote-tech-jobs-api.json) · [Make](make-blueprints/remote-tech-jobs-api.make.json) | `https://mcp.apify.com/?actors=bitblox/remote-tech-jobs-api` |
+| 29 | [Google Play Apps & Reviews Scraper API (MCP-Ready)](https://apify.com/bitblox/google-play-reviews-mcp) | [n8n](n8n-templates/google-play-reviews-mcp.json) · [Make](make-blueprints/google-play-reviews-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/google-play-reviews-mcp` |
+| 30 | [Universal E-Commerce Product, Price & Stock API (MCP)](https://apify.com/bitblox/universal-ecommerce-scraper) | [n8n](n8n-templates/universal-ecommerce-scraper.json) · [Make](make-blueprints/universal-ecommerce-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/universal-ecommerce-scraper` |
+| 31 | [GitHub Trending Repos & Developer Leads API (MCP)](https://apify.com/bitblox/github-trending-leads-mcp) | [n8n](n8n-templates/github-trending-leads-mcp.json) · [Make](make-blueprints/github-trending-leads-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/github-trending-leads-mcp` |
+| 32 | [LLM Pricing & Cheapest AI Model Finder API (MCP-Ready)](https://apify.com/bitblox/llm-pricing-models-api) | [n8n](n8n-templates/llm-pricing-models-api.json) · [Make](make-blueprints/llm-pricing-models-api.make.json) | `https://mcp.apify.com/?actors=bitblox/llm-pricing-models-api` |
+| 33 | [AI Releases, Hugging Face Trending Models & Daily Papers (MCP)](https://apify.com/bitblox/ai-releases-huggingface-mcp) | [n8n](n8n-templates/ai-releases-huggingface-mcp.json) · [Make](make-blueprints/ai-releases-huggingface-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/ai-releases-huggingface-mcp` |
+| 34 | [Podcast Search, Episodes & RSS Feed API (MCP-Ready)](https://apify.com/bitblox/podcast-search-episodes-mcp) | [n8n](n8n-templates/podcast-search-episodes-mcp.json) · [Make](make-blueprints/podcast-search-episodes-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/podcast-search-episodes-mcp` |
+| 35 | [EU VAT (VIES) Validator & Live ECB Forex API (MCP-Ready)](https://apify.com/bitblox/eu-vat-forex-validator-mcp) | [n8n](n8n-templates/eu-vat-forex-validator-mcp.json) · [Make](make-blueprints/eu-vat-forex-validator-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/eu-vat-forex-validator-mcp` |
+| 36 | [npm & PyPI Library Docs, Releases & Package Health API (MCP)](https://apify.com/bitblox/npm-pypi-docs-releases-mcp) | [n8n](n8n-templates/npm-pypi-docs-releases-mcp.json) · [Make](make-blueprints/npm-pypi-docs-releases-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/npm-pypi-docs-releases-mcp` |
+| 37 | [CVE & Open-Source Security Vulnerability Audit API (OSV MCP)](https://apify.com/bitblox/cve-osv-security-audit-mcp) | [n8n](n8n-templates/cve-osv-security-audit-mcp.json) · [Make](make-blueprints/cve-osv-security-audit-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/cve-osv-security-audit-mcp` |
+| 38 | [Clinical Trials & Pharma Research API (ClinicalTrials.gov MCP)](https://apify.com/bitblox/clinical-trials-research-mcp) | [n8n](n8n-templates/clinical-trials-research-mcp.json) · [Make](make-blueprints/clinical-trials-research-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/clinical-trials-research-mcp` |
+| 39 | [World Bank Macro Economic Data API — GDP & Inflation (MCP)](https://apify.com/bitblox/world-bank-macro-economic-mcp) | [n8n](n8n-templates/world-bank-macro-economic-mcp.json) · [Make](make-blueprints/world-bank-macro-economic-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/world-bank-macro-economic-mcp` |
+| 40 | [SEC EDGAR Company Filings, 10-K/10-Q & Financials API (MCP)](https://apify.com/bitblox/sec-edgar-filings-financials-mcp) | [n8n](n8n-templates/sec-edgar-filings-financials-mcp.json) · [Make](make-blueprints/sec-edgar-filings-financials-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/sec-edgar-filings-financials-mcp` |
+| 41 | [OpenAlex Academic Papers, Citations & Authors API (MCP-Ready)](https://apify.com/bitblox/openalex-academic-research-mcp) | [n8n](n8n-templates/openalex-academic-research-mcp.json) · [Make](make-blueprints/openalex-academic-research-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/openalex-academic-research-mcp` |
+| 42 | [Bol.com Product, Price, EAN & Seller Scraper (NL/BE MCP)](https://apify.com/bitblox/bol-com-price-ean-scraper) | [n8n](n8n-templates/bol-com-price-ean-scraper.json) · [Make](make-blueprints/bol-com-price-ean-scraper.make.json) | `https://mcp.apify.com/?actors=bitblox/bol-com-price-ean-scraper` |
+| 43 | [Catawiki Auctions, Live Bids & Luxury Lots Scraper (MCP)](https://apify.com/bitblox/catawiki-auctions-scraper-mcp) | [n8n](n8n-templates/catawiki-auctions-scraper-mcp.json) · [Make](make-blueprints/catawiki-auctions-scraper-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/catawiki-auctions-scraper-mcp` |
+| 44 | [Marktplaats.nl Listings, Prices & Seller Scraper (NL MCP)](https://apify.com/bitblox/marktplaats-nl-scraper-mcp) | [n8n](n8n-templates/marktplaats-nl-scraper-mcp.json) · [Make](make-blueprints/marktplaats-nl-scraper-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/marktplaats-nl-scraper-mcp` |
+| 45 | [Steam Games, Prices, Live Players & Reviews API (MCP-Ready)](https://apify.com/bitblox/steam-games-reviews-mcp) | [n8n](n8n-templates/steam-games-reviews-mcp.json) · [Make](make-blueprints/steam-games-reviews-mcp.make.json) | `https://mcp.apify.com/?actors=bitblox/steam-games-reviews-mcp` |
 
----
+## How to Use with n8n or Make.com
 
-## European E-Commerce & Price Monitoring
+1. Download any JSON file from `n8n-templates/` or `make-blueprints/`.
+2. Import it into n8n (**Import from File**) or Make.com (**Import Blueprint**).
+3. Set your `APIFY_TOKEN` and run on a schedule or webhook trigger.
 
-| Actor | What It Extracts | Pricing | Link |
-| :--- | :--- | :--- | :--- |
-| **eMAG Scraper (Products, EAN & Seller Leads)** | eMAG.ro product prices, specs & verified B2B seller leads (CUI/VAT, email, phone, IBAN) | $2.50 / 1K items | [Open on Apify](https://apify.com/bitblox/emag-scraper) |
-| **Tweakers Pricewatch Scraper (NL/BE)** | Lowest prices, bulk EAN/GTIN lookup, specs & all Dutch/Belgian webshop offers | $3.00 / 1K products | [Open on Apify](https://apify.com/bitblox/tweakers-pricewatch-scraper) |
-| **Geizhals EU Scraper (DE/AT/EU/UK/PL)** | Product prices, bulk EAN lookup, specs & live merchant offers with shipping costs | $2.00 / 1K products | [Open on Apify](https://apify.com/bitblox/geizhals-eu-scraper) |
-| **EU Refurbished Price & Grade Tracker** | Refurbed & Swappie SKU prices by storage, color & condition grade across 10 EU countries | $2.00 / 1K variants | [Open on Apify](https://apify.com/bitblox/eu-refurbished-tracker) |
-| **Vinted EU Scraper** | Listings, prices, sizes, conditions & seller ratings across NL, BE, DE, FR, ES, IT, UK & PL | $2.00 / 1K items | [Open on Apify](https://apify.com/bitblox/vinted-eu-scraper) |
-| **Cardmarket & TCGplayer Price Enricher** | MTG & Pokemon card lists enriched with live EUR/USD prices & arbitrage spreads | $2.00 / 1K cards | [Open on Apify](https://apify.com/bitblox/tcg-price-enricher) |
-| **Warhammer 40k & AoS Stock & Price Tracker** | Live stock status, prices & MSRP discounts across EU/UK/US retailers | $2.00 / 1K items | [Open on Apify](https://apify.com/bitblox/warhammer-stock-price-tracker) |
-| **NL Occasions + RDW Open Data Enrichment** | Dutch used cars enriched with official RDW APK expiry, import status & catalog price | $2.50 / 1K cars | [Open on Apify](https://apify.com/bitblox/nl-occasions-rdw) |
+## License
 
----
-
-## B2B Lead Generation, Hiring Intent & Tenders
-
-| Actor | What It Extracts | Pricing | Link |
-| :--- | :--- | :--- | :--- |
-| **Benelux Webshop Leads (NL/BE)** | Certified WebwinkelKeur & Thuiswinkel webshops with KvK, VAT, email & live tech stack | $3.00 / 1K leads | [Open on Apify](https://apify.com/bitblox/benelux-webshop-leads) |
-| **European ATS Jobs API** | Live jobs & hiring intent from Recruitee, Personio, Teamtailor & Homerun career sites | $1.50 / 1K jobs | [Open on Apify](https://apify.com/bitblox/eu-ats-jobs-scraper) |
-| **German B2B Lead & Impressum Enricher** | 11880.com business leads enriched with official German Impressum emails & contacts | $4.00 / 1K leads | [Open on Apify](https://apify.com/bitblox/dach-b2b-leads) |
-| **EU Public Tenders Scraper (TED.europa.eu)** | European public procurement notices filtered by country, CPV code & keywords | $3.00 / 1K tenders | [Open on Apify](https://apify.com/bitblox/ted-eu-tenders) |
-| **Immoweb Belgium Real Estate & Agencies** | Belgian property listings with agency phone numbers, emails & websites | $2.50 / 1K listings | [Open on Apify](https://apify.com/bitblox/immoweb-belgium-real-estate-agency-scraper) |
-
----
-
-## Crypto Arbitrage, Prediction Markets & Sports API
-
-| Actor | What It Extracts | Pricing | Link |
-| :--- | :--- | :--- | :--- |
-| **Crypto Funding Rate Arbitrage Scanner** | Perpetual funding rates & delta-neutral APY % across Hyperliquid, Bybit, dYdX & Gate.io | $2.00 / 1K pairs | [Open on Apify](https://apify.com/bitblox/crypto-funding-arbitrage) |
-| **Polymarket & Kalshi Arbitrage Scanner** | Matched prediction market odds, YES/NO spreads & hedged arbitrage edges | $2.50 / 1K markets | [Open on Apify](https://apify.com/bitblox/polymarket-kalshi-arbitrage) |
-| **ESPN Sports API (Scores, Odds, Injuries & Standings)** | Live scores, betting spreads, player injury reports (NBA/NFL/NHL/MLB) & standings for 11 leagues | $1.50 / 1K items | [Open on Apify](https://apify.com/bitblox/espn-sports-api) |
-
----
-
-Built by [BitbloX](https://bitblox.nl/tools/).
-
----
-
-## Ready-to-Import n8n Workflow Templates
-
-Download pre-built n8n `.json` workflows for all 20 Actors in [`/n8n-templates/`](./n8n-templates/README.md).
-
-
-## Make.com Blueprints (`make-blueprints/`)
-
-Every Actor also has a ready-to-import **Make.com Scenario Blueprint** in [`make-blueprints/`](./make-blueprints):
-
-1. Open **Make.com** -> Create a new Scenario.
-2. Click the bottom-bar **... -> Import Blueprint** and select any `.json` file from `make-blueprints/`.
-3. Replace `YOUR_APIFY_TOKEN` in the HTTP module URL with your Apify API token and connect Google Sheets, Slack, Telegram, or OpenAI.
+MIT — Maintained by [BitbloX](https://bitblox.nl/).
